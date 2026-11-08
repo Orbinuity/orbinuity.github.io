@@ -14,5 +14,6 @@
     "orbo": ["Orbo", "A way to be together!", [["https://orbo.orbinuity.nl", "Website"]]],
     "pyneltuya": ["PyNelTuya", "Control Tuya matrix lights with python", [["https://pypi.org/p/PyNelTuya", "PyPi"]]],
     "RoonWebUI": ["Roon Web UI", "Roon Extension to create a web ui.", []],
-    "Roosterly": ["Roosterly", "A easy school planner!", [["https://roosterly.orbinuity.nl", "Website"]]]
+    "Roosterly": ["Roosterly", "A easy school planner!", [["https://roosterly.orbinuity.nl", "Website"]]],
+    "RoosterlyWork": ["Roosterly Work", "Easily manage your worker's hours and shifts", [["https://work.orbinuity.nl", "Website"]]]
 }
